@@ -1465,9 +1465,9 @@ mongoose-types@^1.0.3:
     mongoose ">= 1.0.16"
 
 "mongoose@>= 1.0.16", mongoose@^7.8.7:
-  version "7.8.14"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-7.8.14.tgz#e869648947d42d80068e89f6cfd6257c060be534"
-  integrity sha512-5PhQn/gO+E/kHkdj+NDh/4En3fZpQi9w8YhAkT/ESLIDsSn8XUTkw5ix9910Vf1zZExo9aZaMMYCPORkCqkM4Q==
+  version "7.8.17"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-7.8.17.tgz#f014582fb199b84c05e7313433afdb6a1708e375"
+  integrity sha512-OE/oFzgTwp5/M/mrXWqUtk7LRbFFVX8QB6fjoW+LwJ4VXbiPvedDJUr+yr5cABhnUQAwj5TlT25/LQcxd+h3vg==
   dependencies:
     bson "^5.5.0"
     kareem "2.5.1"
